@@ -1,2 +1,1 @@
-# global-surface-air-temperature-explorer-gee
-Interactive Google Earth Engine (GEE) app analyzing 40-year surface air temperature shifts (1981–1999 vs. 2000–2020) across any country using ECMWF ERA5-Land.
+An open-source, interactive climate analysis tool built with Google Earth Engine and ECMWF ERA5-Land. Explore temperature changes, seasonal patterns, warming trends, spatial hotspots and climate extremes through transparent, reproducible methods. Designed to be adaptable to countries and regions worldwide, with accessible explanations for students, researchers and citizens.
