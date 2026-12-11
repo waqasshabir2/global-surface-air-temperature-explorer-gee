@@ -1,4 +1,4 @@
-# Global Surface Air Temperature Explorer (1981-2020)
+# Global Surface Air Temperature Explorer (1981-2020) 
 
 ### An interactive, country-level 2-metre air temperature analysis application built with Google Earth Engine
 
